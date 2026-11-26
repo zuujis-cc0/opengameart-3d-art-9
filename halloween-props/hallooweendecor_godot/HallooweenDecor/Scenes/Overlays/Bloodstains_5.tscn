@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://assets/HallooweenDecor/GLTF/BloodStains.material" type="Material" id=1]
+
+[sub_resource type="ArrayMesh" id=98]
+resource_name = "HallooweenDecor_EMIT_HDO_2k059"
+surfaces/0 = {
+"aabb": AABB( -0.654165, -0.5879, -3.2037e-08, 1.30834, 1.1758, 1e-05 ),
+"array_data": PoolByteArray( 91, 119, 39, 63, 149, 128, 22, 191, 15, 153, 9, 179, 0, 0, 126, 63, 202, 53, 158, 59, 91, 119, 39, 191, 149, 128, 22, 191, 15, 153, 9, 179, 0, 0, 126, 63, 168, 50, 158, 59, 91, 119, 39, 63, 149, 128, 22, 63, 15, 153, 9, 51, 0, 0, 126, 63, 202, 53, 103, 57, 91, 119, 39, 191, 149, 128, 22, 63, 15, 153, 9, 51, 0, 0, 127, 63, 168, 50, 103, 57 ),
+"array_index_data": PoolByteArray( 1, 0, 2, 0, 0, 0, 1, 0, 3, 0, 2, 0 ),
+"blend_shape_data": [  ],
+"format": 2194711,
+"index_count": 6,
+"material": ExtResource( 1 ),
+"primitive": 4,
+"skeleton_aabb": [  ],
+"vertex_count": 4
+}
+
+[node name="Bloodstains_5" type="MeshInstance"]
+mesh = SubResource( 98 )

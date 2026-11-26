@@ -1,0 +1,626 @@
+[gd_scene load_steps=135 format=2]
+
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_8.tscn" type="PackedScene" id=1]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_18.tscn" type="PackedScene" id=2]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_6.tscn" type="PackedScene" id=3]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_14.tscn" type="PackedScene" id=4]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_7.tscn" type="PackedScene" id=5]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Bottles_3.tscn" type="PackedScene" id=6]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Bottles_4.tscn" type="PackedScene" id=7]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Bottles_2.tscn" type="PackedScene" id=8]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/BodyBag.tscn" type="PackedScene" id=9]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/WitchHat.tscn" type="PackedScene" id=10]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Bottles_1.tscn" type="PackedScene" id=11]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Tombstone1_3.tscn" type="PackedScene" id=12]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Tombstone3_3.tscn" type="PackedScene" id=13]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Tombstone4_3.tscn" type="PackedScene" id=14]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Pot_Leg.tscn" type="PackedScene" id=15]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Limb_Legs.tscn" type="PackedScene" id=16]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Limb_Foot.tscn" type="PackedScene" id=17]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Limb_Hand.tscn" type="PackedScene" id=18]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Balloon.tscn" type="PackedScene" id=19]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Containters_1.tscn" type="PackedScene" id=20]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Containters_4.tscn" type="PackedScene" id=21]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Tombstone2_3.tscn" type="PackedScene" id=22]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/PotHand.tscn" type="PackedScene" id=23]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_Treat.tscn" type="PackedScene" id=24]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_Walk.tscn" type="PackedScene" id=25]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_HappyHalloween.tscn" type="PackedScene" id=26]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Pot.tscn" type="PackedScene" id=27]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_Welcome.tscn" type="PackedScene" id=28]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_Trick.tscn" type="PackedScene" id=29]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/PotShoe.tscn" type="PackedScene" id=30]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_Party.tscn" type="PackedScene" id=31]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_Beer.tscn" type="PackedScene" id=32]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_Free.tscn" type="PackedScene" id=33]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_Peace.tscn" type="PackedScene" id=34]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Containters_2.tscn" type="PackedScene" id=35]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Ghosts_Hanging_1.tscn" type="PackedScene" id=36]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_Run.tscn" type="PackedScene" id=37]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Ghosts_Hanging_3.tscn" type="PackedScene" id=38]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Coffin_1.tscn" type="PackedScene" id=39]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Ghosts_Ground_3.tscn" type="PackedScene" id=40]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Ghosts_Ground_2.tscn" type="PackedScene" id=41]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Containters_3.tscn" type="PackedScene" id=42]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Coffin_2.tscn" type="PackedScene" id=43]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Pumpkin2_4.tscn" type="PackedScene" id=44]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Ghosts_Hanging_2.tscn" type="PackedScene" id=45]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Pumpkin2_1.tscn" type="PackedScene" id=46]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Pumpkin2_5.tscn" type="PackedScene" id=47]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Ghosts_Ground_1.tscn" type="PackedScene" id=48]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Pumpkin1_2.tscn" type="PackedScene" id=49]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Coffin_3.tscn" type="PackedScene" id=50]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Pumpkin2_3.tscn" type="PackedScene" id=51]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Tombstone1_2.tscn" type="PackedScene" id=52]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Tombstone1_1.tscn" type="PackedScene" id=53]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Tombstone3_1.tscn" type="PackedScene" id=54]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Tombstone4_1.tscn" type="PackedScene" id=55]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_TrickOrTreat.tscn" type="PackedScene" id=56]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Tombstone2_2.tscn" type="PackedScene" id=57]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Tombstone3_2.tscn" type="PackedScene" id=58]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Tombstone4_2.tscn" type="PackedScene" id=59]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Tombstone2_1.tscn" type="PackedScene" id=60]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Pumpkin2_2.tscn" type="PackedScene" id=61]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_2.tscn" type="PackedScene" id=62]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_9.tscn" type="PackedScene" id=63]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_10.tscn" type="PackedScene" id=64]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_11.tscn" type="PackedScene" id=65]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_12.tscn" type="PackedScene" id=66]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Cobwebs_9.tscn" type="PackedScene" id=67]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Cobwebs_UpperCorner.tscn" type="PackedScene" id=68]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Cobwebs_LowerCorner.tscn" type="PackedScene" id=69]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_16.tscn" type="PackedScene" id=70]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_3.tscn" type="PackedScene" id=71]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Cobwebs_Corner.tscn" type="PackedScene" id=72]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Cobwebs_8.tscn" type="PackedScene" id=73]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_4.tscn" type="PackedScene" id=74]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_15.tscn" type="PackedScene" id=75]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_20.tscn" type="PackedScene" id=76]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_1.tscn" type="PackedScene" id=77]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_15.tscn" type="PackedScene" id=78]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Pumpkin1_1.tscn" type="PackedScene" id=79]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_2.tscn" type="PackedScene" id=80]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_5.tscn" type="PackedScene" id=81]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_21.tscn" type="PackedScene" id=82]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_20.tscn" type="PackedScene" id=83]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_6.tscn" type="PackedScene" id=84]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_18.tscn" type="PackedScene" id=85]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_11.tscn" type="PackedScene" id=86]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_19.tscn" type="PackedScene" id=87]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_1.tscn" type="PackedScene" id=88]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Pumpkin1_4.tscn" type="PackedScene" id=89]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_14.tscn" type="PackedScene" id=90]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_4.tscn" type="PackedScene" id=91]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_7.tscn" type="PackedScene" id=92]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_8.tscn" type="PackedScene" id=93]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_12.tscn" type="PackedScene" id=94]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Cracks_1.tscn" type="PackedScene" id=95]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Cracks_4.tscn" type="PackedScene" id=96]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_10.tscn" type="PackedScene" id=97]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_2.tscn" type="PackedScene" id=98]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Pumpkin1_3.tscn" type="PackedScene" id=99]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_1.tscn" type="PackedScene" id=100]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Faces_3.tscn" type="PackedScene" id=101]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_16.tscn" type="PackedScene" id=102]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_17.tscn" type="PackedScene" id=103]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Cracks_3.tscn" type="PackedScene" id=104]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Text_13.tscn" type="PackedScene" id=105]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Cracks_2.tscn" type="PackedScene" id=106]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Faces_1.tscn" type="PackedScene" id=107]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Faces_5.tscn" type="PackedScene" id=108]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Faces_8.tscn" type="PackedScene" id=109]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Faces_7.tscn" type="PackedScene" id=110]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Faces_4.tscn" type="PackedScene" id=111]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Board_3.tscn" type="PackedScene" id=112]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Props/Pumpkin1_5.tscn" type="PackedScene" id=113]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_22.tscn" type="PackedScene" id=114]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_17.tscn" type="PackedScene" id=115]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_13.tscn" type="PackedScene" id=116]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_5.tscn" type="PackedScene" id=117]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_21.tscn" type="PackedScene" id=118]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_3.tscn" type="PackedScene" id=119]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Faces_6.tscn" type="PackedScene" id=120]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Faces_9.tscn" type="PackedScene" id=121]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_19.tscn" type="PackedScene" id=122]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_23.tscn" type="PackedScene" id=123]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/Bloodstains_9.tscn" type="PackedScene" id=124]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/Overlays/HDO_Faces_2.tscn" type="PackedScene" id=125]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/RagDolls/RagDollBodyBag_2.tscn" type="PackedScene" id=126]
+[ext_resource path="res://assets/Furnitures/Scenes/Furnitures/Furniture_Table_5.tscn" type="PackedScene" id=128]
+[ext_resource path="res://assets/HallooweenDecor/Scenes/RagDolls/RagDollLimb_Legs_2.tscn" type="PackedScene" id=129]
+
+[sub_resource type="CubeMesh" id=129]
+flip_faces = true
+size = Vector3( 25, 25, 25 )
+
+[sub_resource type="SpatialMaterial" id=132]
+albedo_color = Color( 0.564706, 0.564706, 0.486275, 1 )
+
+[sub_resource type="ConcavePolygonShape" id=130]
+data = PoolVector3Array( 12.5, 12.5, 12.5, -12.5, 12.5, 12.5, -12.5, -12.5, 12.5, 12.5, -12.5, 12.5, 12.5, 12.5, 12.5, -12.5, -12.5, 12.5, -12.5, 12.5, -12.5, 12.5, 12.5, -12.5, 12.5, -12.5, -12.5, -12.5, -12.5, -12.5, -12.5, 12.5, -12.5, 12.5, -12.5, -12.5, 12.5, 12.5, -12.5, 12.5, 12.5, 12.5, 12.5, -12.5, 12.5, 12.5, -12.5, -12.5, 12.5, 12.5, -12.5, 12.5, -12.5, 12.5, -12.5, 12.5, 12.5, -12.5, 12.5, -12.5, -12.5, -12.5, -12.5, -12.5, -12.5, 12.5, -12.5, 12.5, 12.5, -12.5, -12.5, -12.5, -12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5, -12.5, -12.5, 12.5, -12.5, -12.5, 12.5, 12.5, 12.5, 12.5, -12.5, 12.5, -12.5, 12.5, -12.5, -12.5, 12.5, -12.5, -12.5, -12.5, 12.5, -12.5, -12.5, 12.5, -12.5, 12.5, -12.5, -12.5, -12.5 )
+
+[sub_resource type="CubeMesh" id=126]
+size = Vector3( 50, 2, 50 )
+
+[sub_resource type="SpatialMaterial" id=128]
+albedo_color = Color( 0.698039, 0.698039, 0.698039, 1 )
+
+[sub_resource type="ConcavePolygonShape" id=131]
+data = PoolVector3Array( -25, 1, 25, 25, 1, 25, -25, -1, 25, 25, 1, 25, 25, -1, 25, -25, -1, 25, 25, 1, -25, -25, 1, -25, 25, -1, -25, -25, 1, -25, -25, -1, -25, 25, -1, -25, 25, 1, 25, 25, 1, -25, 25, -1, 25, 25, 1, -25, 25, -1, -25, 25, -1, 25, -25, 1, -25, -25, 1, 25, -25, -1, -25, -25, 1, 25, -25, -1, 25, -25, -1, -25, 25, 1, 25, -25, 1, 25, 25, 1, -25, -25, 1, 25, -25, 1, -25, 25, 1, -25, -25, -1, 25, 25, -1, 25, -25, -1, -25, 25, -1, 25, 25, -1, -25, -25, -1, -25 )
+
+[node name="HallooweenDecor" type="Spatial"]
+
+[node name="Bottles_3" parent="." instance=ExtResource( 6 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.19724, 0.929289, -3.03816 )
+mode = 1
+
+[node name="Bottles_2" parent="." instance=ExtResource( 8 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1526, 0.371804, -2.7863 )
+mode = 1
+
+[node name="Bottles_4" parent="." instance=ExtResource( 7 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.15819, 0.285869, -2.95551 )
+mode = 1
+
+[node name="BodyBag" parent="." instance=ExtResource( 9 )]
+transform = Transform( -4.37114e-08, 1, -4.37114e-08, 0, -4.37114e-08, -1, -1, -4.37114e-08, 1.91069e-15, -5.75702, -0.536834, -0.865555 )
+
+[node name="WitchHat" parent="." instance=ExtResource( 10 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8.9115, 0.523601, -1.38436 )
+
+[node name="PotHand" parent="." instance=ExtResource( 23 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.35903, 0.891547, -3.02286 )
+mode = 1
+
+[node name="Containters_4" parent="." instance=ExtResource( 21 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8.19707, -0.505424, 0.0343207 )
+mode = 1
+
+[node name="Containters_1" parent="." instance=ExtResource( 20 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -7.60762, -0.505424, 0.0226026 )
+mode = 1
+
+[node name="Bottles_1" parent="." instance=ExtResource( 11 )]
+transform = Transform( 0.986291, 0.165013, 0, -0.165013, 0.986291, 0, 0, 0, 1, -0.979258, 0.402021, -2.86258 )
+mode = 1
+
+[node name="Tombstone2_3" parent="." instance=ExtResource( 22 )]
+transform = Transform( 1, 0, 0, 0, 0.993643, 0.112579, 0, -0.112579, 0.993643, -2.47686, -0.376289, -2.93138 )
+mode = 1
+
+[node name="Tombstone1_3" parent="." instance=ExtResource( 12 )]
+transform = Transform( 1, 0, 0, 0, 0.993335, 0.115267, 0, -0.115267, 0.993335, -1.97297, -0.519471, -2.93279 )
+mode = 1
+
+[node name="Tombstone3_3" parent="." instance=ExtResource( 13 )]
+transform = Transform( 1, 0, 0, 0, 0.995707, 0.0925617, 0, -0.0925617, 0.995707, -3.07077, -0.0717826, -2.97642 )
+mode = 1
+
+[node name="Tombstone4_3" parent="." instance=ExtResource( 14 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -4.56277, -0.41683, -2.26898 )
+mode = 1
+
+[node name="Pot_Leg" parent="." instance=ExtResource( 15 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.07277, 0.0479901, -2.8648 )
+mode = 1
+
+[node name="Balloon" parent="." instance=ExtResource( 19 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8.64431, 0.591895, -2.20771 )
+mode = 1
+
+[node name="Limb_Legs" parent="." instance=ExtResource( 16 )]
+transform = Transform( 0.999956, 0, -0.00935483, 0, 1, 0, 0.00935483, 0, 0.999956, -8.15551, -0.753061, -0.867763 )
+
+[node name="Limb_Foot" parent="." instance=ExtResource( 17 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.94264, 0.89854, -3.01023 )
+mode = 1
+
+[node name="Limb_Hand" parent="." instance=ExtResource( 18 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -4.14565, 0.706287, -3.06805 )
+
+[node name="PotShoe" parent="." instance=ExtResource( 30 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.58115, 0.924115, -3.0092 )
+mode = 1
+
+[node name="Pot" parent="." instance=ExtResource( 27 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8.95004, 0.680854, -0.60231 )
+
+[node name="Board_Free" parent="." instance=ExtResource( 33 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.69378, 1.35699, -3.10008 )
+mode = 1
+
+[node name="Board_Party" parent="." instance=ExtResource( 31 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6286, 1.30603, -3.13966 )
+mode = 1
+
+[node name="Board_HappyHalloween" parent="." instance=ExtResource( 26 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.48545, 0.996232, -3.16791 )
+mode = 1
+
+[node name="Board_Walk" parent="." instance=ExtResource( 25 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.65304, 0.299801, -3.15035 )
+mode = 1
+
+[node name="Board_Welcome" parent="." instance=ExtResource( 28 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6572, 1.82276, -3.14036 )
+mode = 1
+
+[node name="Board_Trick" parent="." instance=ExtResource( 29 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -4.61782, 0.611732, -3.16216 )
+mode = 1
+
+[node name="Board_Beer" parent="." instance=ExtResource( 32 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0505, 1.36082, -3.13058 )
+mode = 1
+
+[node name="Board_Peace" parent="." instance=ExtResource( 34 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.66148, 0.594002, -3.13072 )
+mode = 1
+
+[node name="Board_Treat" parent="." instance=ExtResource( 24 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -4.96049, 0.611732, -3.17579 )
+mode = 1
+
+[node name="Board_TrickOrTreat" parent="." instance=ExtResource( 56 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.30684, 0.628715, -3.14074 )
+mode = 1
+
+[node name="Tombstone2_1" parent="." instance=ExtResource( 60 )]
+transform = Transform( 1, 0, 0, 0, 0.995317, 0.0966622, 0, -0.0966622, 0.995317, -2.80524, -0.375892, -1.28421 )
+mode = 1
+
+[node name="Tombstone1_1" parent="." instance=ExtResource( 53 )]
+transform = Transform( 1, 0, 0, 0, 0.99878, 0.0493902, 0, -0.0493902, 0.99878, -6.53222, -0.446128, -1.96846 )
+mode = 1
+
+[node name="Tombstone3_1" parent="." instance=ExtResource( 54 )]
+transform = Transform( 1, 0, 0, 0, 0.999333, 0.0365216, 0, -0.0365216, 0.999333, -3.79011, -0.156047, -0.883919 )
+mode = 1
+
+[node name="Tombstone4_1" parent="." instance=ExtResource( 55 )]
+transform = Transform( 1, 0, 0, 0, 0.991007, 0.133813, 0, -0.133813, 0.991007, -3.99618, -0.499651, -3.10431 )
+mode = 1
+
+[node name="Tombstone2_2" parent="." instance=ExtResource( 57 )]
+transform = Transform( 1, 0, 0, 0, 0.997674, 0.068172, 0, -0.068172, 0.997674, -6.70561, -0.370837, -2.88518 )
+mode = 1
+
+[node name="Tombstone1_2" parent="." instance=ExtResource( 52 )]
+transform = Transform( 1, 0, 0, 0, 0.990674, 0.136252, 0, -0.136252, 0.990674, -4.81571, -0.487264, -2.77557 )
+mode = 1
+
+[node name="Tombstone3_2" parent="." instance=ExtResource( 58 )]
+transform = Transform( 1, 0, 0, 0, 0.989759, 0.14275, 0, -0.14275, 0.989759, -5.72423, -0.04162, -2.98256 )
+mode = 1
+
+[node name="Tombstone4_2" parent="." instance=ExtResource( 59 )]
+transform = Transform( 1, 0, 0, 0, 0.997674, 0.068172, 0, -0.068172, 0.997674, -7.06286, -0.471063, -3.0219 )
+mode = 1
+
+[node name="Pumpkin2_2" parent="." instance=ExtResource( 61 )]
+transform = Transform( -0.35091, 0, 0.936409, 0, 1, 0, -0.936409, 0, -0.35091, -6.36576, 1.3428, 3.20924 )
+
+[node name="Pumpkin2_3" parent="." instance=ExtResource( 51 )]
+transform = Transform( 0.658006, 0, 0.753012, 0, 1, 0, -0.753012, 0, 0.658006, -5.56848, 1.3428, 1.70927 )
+
+[node name="Pumpkin2_4" parent="." instance=ExtResource( 44 )]
+transform = Transform( -0.71021, 0, 0.70399, 0, 1, 0, -0.70399, 0, -0.71021, -5.69484, 0.911172, 3.70736 )
+
+[node name="Pumpkin2_1" parent="." instance=ExtResource( 46 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -6.38145, 1.3428, 1.79572 )
+
+[node name="Ghosts_Hanging_3" parent="." instance=ExtResource( 38 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.10607, 0.454737, -3.01878 )
+mode = 1
+
+[node name="Ghosts_Ground_2" parent="." instance=ExtResource( 41 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -5.64805, -0.564646, -2.341 )
+mode = 1
+
+[node name="Ghosts_Hanging_2" parent="." instance=ExtResource( 45 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -4.13961, 0.471394, -3.06768 )
+mode = 1
+
+[node name="Ghosts_Ground_3" parent="." instance=ExtResource( 40 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -5.31885, -0.573246, -2.30813 )
+mode = 1
+
+[node name="Ghosts_Hanging_1" parent="." instance=ExtResource( 36 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7849, 0.465484, -3.07745 )
+mode = 1
+
+[node name="Ghosts_Ground_1" parent="." instance=ExtResource( 48 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95672, -0.565949, -2.26745 )
+mode = 1
+
+[node name="Containters_2" parent="." instance=ExtResource( 35 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7422, -0.505424, 0.474551 )
+mode = 1
+
+[node name="Containters_3" parent="." instance=ExtResource( 42 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8.26483, -0.505424, 0.535336 )
+mode = 1
+
+[node name="Coffin_3" parent="." instance=ExtResource( 50 )]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -7.7655, 0.699608, -3.02085 )
+
+[node name="Coffin_2" parent="." instance=ExtResource( 43 )]
+transform = Transform( 0.645484, 0, 0.763774, 0, 1, 0, -0.763774, 0, 0.645484, -8.09685, -0.00697696, -1.93258 )
+
+[node name="Coffin_1" parent="." instance=ExtResource( 39 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -9.02283, 0.198886, -1.04315 )
+
+[node name="Board_Run" parent="." instance=ExtResource( 37 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.94063, 0.227654, -3.14157 )
+mode = 1
+
+[node name="Pumpkin2_5" parent="." instance=ExtResource( 47 )]
+transform = Transform( -0.183831, 0, 0.982958, 0, 1, 0, -0.982958, 0, -0.183831, -7.01708, 1.3428, 2.64909 )
+
+[node name="Pumpkin1_2" parent="." instance=ExtResource( 49 )]
+transform = Transform( 0.378923, 0, 0.925428, 0, 1, 0, -0.925428, 0, 0.378923, -7.28845, -0.160704, 3.95742 )
+
+[node name="Pumpkin1_3" parent="." instance=ExtResource( 99 )]
+transform = Transform( 0.623416, 0, 0.781891, 0, 1, 0, -0.781891, 0, 0.623416, -7.58044, -0.13227, 5.46344 )
+
+[node name="Pumpkin1_4" parent="." instance=ExtResource( 89 )]
+transform = Transform( 0.765326, 0, 0.643643, 0, 1, 0, -0.643643, 0, 0.765326, -8.7536, -0.0741787, 6.36998 )
+
+[node name="Pumpkin1_1" parent="." instance=ExtResource( 79 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -10.8063, 1.3428, 6.204 )
+
+[node name="Pumpkin1_5" parent="." instance=ExtResource( 113 )]
+transform = Transform( 0.361104, 0, 0.932526, 0, 1, 0, -0.932526, 0, 0.361104, -8.29358, 1.19041, 4.63716 )
+
+[node name="Board_3" parent="." instance=ExtResource( 112 )]
+transform = Transform( 1, 0, 0, 0, 0.986019, 0.166631, 0, -0.166631, 0.986019, -1.66602, -0.458559, -2.839 )
+mode = 1
+
+[node name="Board_2" parent="." instance=ExtResource( 98 )]
+transform = Transform( -4.37114e-08, 1, -4.37114e-08, 0, -4.37114e-08, -1, -1, -4.37114e-08, 1.91069e-15, -5.32139, -0.725195, -2.32834 )
+mode = 1
+
+[node name="Board_1" parent="." instance=ExtResource( 100 )]
+transform = Transform( -4.37114e-08, 1, -4.37114e-08, 0, -4.37114e-08, -1, -1, -4.37114e-08, 1.91069e-15, -3.74141, 0.827174, -3.04041 )
+mode = 1
+
+[node name="Bloodstains_22" parent="." instance=ExtResource( 114 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -4.38834, 1.52712, -3.18169 )
+
+[node name="HDO_Text_6" parent="." instance=ExtResource( 84 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.57562, 2.30957, -3.19152 )
+
+[node name="HDO_Faces_3" parent="." instance=ExtResource( 101 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -10.5851, 1.52712, -3.19358 )
+
+[node name="HDO_Text_1" parent="." instance=ExtResource( 88 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4893, 1.52712, 0.825297 )
+
+[node name="HDO_Text_2" parent="." instance=ExtResource( 80 )]
+transform = Transform( -4.37114e-08, 0, 1, 0.378261, 0.925699, 1.65343e-08, -0.925699, 0.378261, -4.04636e-08, -12.4952, 1.99978, 0.265149 )
+
+[node name="HDO_Text_10" parent="." instance=ExtResource( 97 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4574, 0.799368, 2.82798 )
+
+[node name="HDO_Text_14" parent="." instance=ExtResource( 90 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 4.37495, 0, -4.37495, 0, -1.91235e-07, -12.4959, 3.13666, 5.1792 )
+
+[node name="HDO_Text_7" parent="." instance=ExtResource( 92 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4833, 1.09388, 4.22436 )
+
+[node name="HDO_Text_15" parent="." instance=ExtResource( 78 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4927, 2.49005, 1.41773 )
+
+[node name="HDO_Text_16" parent="." instance=ExtResource( 102 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4899, 2.43489, 3.74944 )
+
+[node name="HDO_Text_4" parent="." instance=ExtResource( 91 )]
+transform = Transform( -4.37114e-08, 0, 1, -0.188736, 0.982028, -8.24989e-09, -0.982028, -0.188736, -4.29258e-08, -12.447, 1.52712, -0.448222 )
+
+[node name="HDO_Text_5" parent="." instance=ExtResource( 81 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4722, 0.447372, 1.44751 )
+
+[node name="HDO_Text_13" parent="." instance=ExtResource( 105 )]
+transform = Transform( 4.47522, 0, 0, 0, 4.47522, 0, 0, 0, 1, 2.01709, 1.0106, -3.19587 )
+
+[node name="HDO_Text_21" parent="." instance=ExtResource( 82 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.85487, 1.70991, -3.1949 )
+
+[node name="HDO_Text_20" parent="." instance=ExtResource( 83 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4949, 1.52712, 3.42775 )
+
+[node name="HDO_Text_8" parent="." instance=ExtResource( 93 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -5.17095, 1.52712, -3.20023 )
+
+[node name="HDO_Text_18" parent="." instance=ExtResource( 85 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4989, 0.436269, 2.72874 )
+
+[node name="HDO_Text_11" parent="." instance=ExtResource( 86 )]
+transform = Transform( 2.98023e-08, 0, 1, 0.49997, 0.866043, -1.49003e-08, -0.866043, 0.49997, 2.58101e-08, -12.4828, 1.28051, 7.05534 )
+
+[node name="HDO_Text_12" parent="." instance=ExtResource( 94 )]
+transform = Transform( 0, 0, 1, 0, 1, 0, -1, 0, 0, -12.2582, 5.26549, 4.45388 )
+
+[node name="HDO_Text_17" parent="." instance=ExtResource( 103 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6252, 1.74297, -3.18977 )
+
+[node name="HDO_Text_19" parent="." instance=ExtResource( 87 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8.01655, 2.01585, -3.20074 )
+
+[node name="HDO_Cracks_1" parent="." instance=ExtResource( 95 )]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -3.7878, -0.748418, -0.890771 )
+
+[node name="HDO_Cracks_4" parent="." instance=ExtResource( 96 )]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -8.13778, -0.739649, 0.473942 )
+
+[node name="HDO_Cracks_3" parent="." instance=ExtResource( 104 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4686, 1.52712, -0.444069 )
+
+[node name="HDO_Cracks_2" parent="." instance=ExtResource( 106 )]
+transform = Transform( 2.98023e-08, 0, 1, 0, 1, 0, -1, 0, 2.98023e-08, -12.4745, 1.83094, 1.53134 )
+
+[node name="HDO_Faces_1" parent="." instance=ExtResource( 107 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4683, 3.62322, 5.19507 )
+
+[node name="HDO_Faces_5" parent="." instance=ExtResource( 108 )]
+transform = Transform( 0.921978, -0.387242, 0, 0.387242, 0.921978, 0, 0, 0, 1, 2.15233, 2.9814, -3.17292 )
+
+[node name="HDO_Faces_8" parent="." instance=ExtResource( 109 )]
+transform = Transform( 0.888457, 0.45896, 0, -0.45896, 0.888457, 0, 0, 0, 1, -4.59267, 3.91864, -3.18782 )
+
+[node name="HDO_Faces_7" parent="." instance=ExtResource( 110 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4813, 1.29095, 0.362808 )
+
+[node name="HDO_Faces_4" parent="." instance=ExtResource( 111 )]
+transform = Transform( -4.37114e-08, 0, 1, -3.77229, 2.0066, -1.64892e-07, -2.0066, -3.77229, -8.77115e-08, -12.4485, 4.46736, 0.428359 )
+
+[node name="HDO_Faces_2" parent="." instance=ExtResource( 125 )]
+transform = Transform( 0.816006, -0.578043, 0, 0.578043, 0.816006, 0, 0, 0, 1, -6.38966, 3.56419, -3.19785 )
+
+[node name="HDO_Faces_6" parent="." instance=ExtResource( 120 )]
+transform = Transform( -0.351727, 0.936103, 0, -0.936103, -0.351727, 0, 0, 0, 1, -7.90077, 3.66564, -3.17733 )
+
+[node name="HDO_Faces_9" parent="." instance=ExtResource( 121 )]
+transform = Transform( 0.860849, -0.508861, 0, 0.508861, 0.860849, 0, 0, 0, 1, -0.245946, 2.64587, -3.17978 )
+
+[node name="Bloodstains_3" parent="." instance=ExtResource( 119 )]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -7.99108, -0.748445, -0.908894 )
+
+[node name="Bloodstains_5" parent="." instance=ExtResource( 117 )]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -5.3587, -0.745708, -0.92536 )
+
+[node name="Bloodstains_13" parent="." instance=ExtResource( 116 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4888, 0.168015, 5.65184 )
+
+[node name="Bloodstains_17" parent="." instance=ExtResource( 115 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -7.66453, 1.52712, -3.19859 )
+
+[node name="Bloodstains_19" parent="." instance=ExtResource( 122 )]
+transform = Transform( -0.707107, -0.707107, 0, 0.707107, -0.707107, 0, 0, 0, 1, -1.02866, 2.22608, -3.19633 )
+
+[node name="Bloodstains_23" parent="." instance=ExtResource( 123 )]
+transform = Transform( -4.37114e-08, 0, 1, -0.244986, -0.969527, -1.07087e-08, 0.969527, -0.244986, 4.23794e-08, -12.499, 5.28499, 2.83681 )
+
+[node name="Bloodstains_21" parent="." instance=ExtResource( 118 )]
+transform = Transform( 3.86668, 0, 0, 0, 3.86668, 0, 0, 0, 1, -1.61454, 4.40842, -3.18029 )
+
+[node name="Bloodstains_9" parent="." instance=ExtResource( 124 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4983, 3.73492, -1.37558 )
+
+[node name="Bloodstains_4" parent="." instance=ExtResource( 74 )]
+transform = Transform( 1.58143, 0, 0, 0, -4.37114e-08, 1, 0, -1.58143, -6.91267e-08, -1.29268, -0.736868, -2.98511 )
+
+[node name="Bloodstains_6" parent="." instance=ExtResource( 3 )]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -6.13836, -0.750968, -0.898537 )
+
+[node name="Bloodstains_2" parent="." instance=ExtResource( 62 )]
+transform = Transform( 2.9915, 0, 0, 0, -4.36819e-08, 0.999325, 0, -2.9915, -1.30763e-07, -3.36269, -0.751764, 1.26771 )
+
+[node name="Bloodstains_1" parent="." instance=ExtResource( 77 )]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -4.84175, -0.745176, -1.06759 )
+
+[node name="Bloodstains_7" parent="." instance=ExtResource( 5 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -5.2155, 1.52712, -3.18662 )
+
+[node name="Bloodstains_8" parent="." instance=ExtResource( 1 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -6.52656, 1.52712, -3.17096 )
+
+[node name="Bloodstains_10" parent="." instance=ExtResource( 64 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -5.79056, 1.52712, -3.17483 )
+
+[node name="Bloodstains_12" parent="." instance=ExtResource( 66 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -6.43669, 2.69274, -3.19861 )
+
+[node name="Bloodstains_11" parent="." instance=ExtResource( 65 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4928, 0.927078, 1.7791 )
+
+[node name="Bloodstains_14" parent="." instance=ExtResource( 4 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4827, 1.52712, -0.0898151 )
+
+[node name="Bloodstains_16" parent="." instance=ExtResource( 70 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -5.17957, 0.261467, -3.18769 )
+
+[node name="Bloodstains_15" parent="." instance=ExtResource( 75 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.20813, -0.0314898, -3.19092 )
+
+[node name="Bloodstains_18" parent="." instance=ExtResource( 2 )]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -5.0975, -0.752074, -2.20014 )
+
+[node name="Bloodstains_20" parent="." instance=ExtResource( 76 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.42577, 0.961668, -3.17989 )
+
+[node name="HDO_Text_3" parent="." instance=ExtResource( 71 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4829, 1.83687, 1.75128 )
+
+[node name="HDO_Text_9" parent="." instance=ExtResource( 63 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -12.4932, 1.45019, 1.82899 )
+
+[node name="Cobwebs_UpperCorner" parent="." instance=ExtResource( 68 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -11.3648, 5.84539, -2.29782 )
+
+[node name="Cobwebs_LowerCorner" parent="." instance=ExtResource( 69 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -11.4048, 0.412666, -1.94404 )
+
+[node name="Cobwebs_Corner" parent="." instance=ExtResource( 72 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -12.1029, 2.44098, -2.90986 )
+
+[node name="Cobwebs_8" parent="." instance=ExtResource( 73 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -10.4845, 0.680323, -2.8518 )
+
+[node name="Cobwebs_9" parent="." instance=ExtResource( 67 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -10.4845, 3.02831, -2.8518 )
+
+[node name="Furniture_Table_5" parent="." instance=ExtResource( 128 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8.64622, 0.231911, 4.51887 )
+
+[node name="MeshInstance2" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5.979, 9.299 )
+mesh = SubResource( 129 )
+skeleton = NodePath("../MeshInstance")
+material/0 = SubResource( 132 )
+
+[node name="StaticBody" type="StaticBody" parent="MeshInstance2"]
+
+[node name="CollisionShape" type="CollisionShape" parent="MeshInstance2/StaticBody"]
+shape = SubResource( 130 )
+
+[node name="MeshInstance" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.75426, 0 )
+mesh = SubResource( 126 )
+material/0 = SubResource( 128 )
+
+[node name="StaticBody" type="StaticBody" parent="MeshInstance"]
+
+[node name="CollisionShape" type="CollisionShape" parent="MeshInstance/StaticBody"]
+shape = SubResource( 131 )
+
+[node name="RagDollLimb_Legs_2" parent="." instance=ExtResource( 129 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.40013, 1.04782, 2.30035 )
+
+[node name="RagDollBodyBag_2" parent="." instance=ExtResource( 126 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -5.50453, 1.10335, 2.42793 )
+
+[node name="Lighting" type="Spatial" parent="."]
+
+[node name="DirectionalLight" type="DirectionalLight" parent="Lighting"]
+transform = Transform( 0.835386, 0.379024, -0.398084, 0, 0.724232, 0.689556, 0.549664, -0.576046, 0.605013, 0, 7.39568, 15.795 )
+visible = false
+shadow_enabled = true
+
+[node name="OmniLight" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.84072, 3.98212, 1.50849 )
+light_energy = 2.0
+light_indirect_energy = 2.0
+shadow_enabled = true
+omni_range = 7.58593
+
+[node name="OmniLight2" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -6.26799, 1.31587, 8.43151 )
+light_energy = 2.0
+light_indirect_energy = 2.0
+shadow_enabled = true
+omni_range = 7.58593
+
+[node name="OmniLight3" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8.48947, 3.45583, 2.44133 )
+omni_range = 7.58593

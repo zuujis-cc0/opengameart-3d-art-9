@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://assets/HallooweenDecor/GLTF/Face.material" type="Material" id=1]
+
+[sub_resource type="ArrayMesh" id=89]
+resource_name = "HallooweenDecor_EMIT_HDO_2k049"
+surfaces/0 = {
+"aabb": AABB( -0.558299, -0.485767, -2.99515e-08, 1.1166, 0.971534, 1.0001e-05 ),
+"array_data": PoolByteArray( 182, 236, 14, 191, 114, 182, 248, 190, 122, 139, 248, 178, 0, 0, 126, 63, 163, 36, 202, 58, 182, 236, 14, 63, 114, 182, 248, 190, 13, 164, 0, 179, 0, 0, 126, 63, 200, 48, 202, 58, 182, 236, 14, 63, 114, 182, 248, 62, 250, 21, 250, 50, 0, 0, 126, 63, 200, 48, 245, 56, 180, 236, 14, 191, 116, 182, 248, 62, 154, 189, 255, 50, 0, 0, 126, 63, 163, 36, 245, 56 ),
+"array_index_data": PoolByteArray( 2, 0, 0, 0, 3, 0, 2, 0, 1, 0, 0, 0 ),
+"blend_shape_data": [  ],
+"format": 2194711,
+"index_count": 6,
+"material": ExtResource( 1 ),
+"primitive": 4,
+"skeleton_aabb": [  ],
+"vertex_count": 4
+}
+
+[node name="HDO_Faces_1" type="MeshInstance"]
+mesh = SubResource( 89 )

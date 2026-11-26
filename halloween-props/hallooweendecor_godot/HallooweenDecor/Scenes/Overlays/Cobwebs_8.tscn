@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://assets/HallooweenDecor/GLTF/Web.material" type="Material" id=1]
+
+[sub_resource type="ArrayMesh" id=124]
+resource_name = "HallooweenDecor_EMIT_HDO_2k001"
+surfaces/0 = {
+"aabb": AABB( -2.19469, -2.12727, -9.84253e-08, 4.38939, 4.25454, 1e-05 ),
+"array_data": PoolByteArray( 216, 117, 12, 192, 58, 37, 8, 192, 222, 93, 211, 179, 0, 0, 126, 63, 104, 35, 0, 60, 216, 117, 12, 192, 58, 37, 8, 64, 222, 93, 211, 51, 0, 0, 126, 63, 104, 35, 138, 145, 216, 117, 12, 64, 58, 37, 8, 192, 222, 93, 211, 179, 0, 0, 126, 63, 63, 56, 0, 60, 216, 117, 12, 64, 58, 37, 8, 64, 222, 93, 211, 51, 0, 0, 127, 63, 63, 56, 138, 145 ),
+"array_index_data": PoolByteArray( 1, 0, 2, 0, 0, 0, 1, 0, 3, 0, 2, 0 ),
+"blend_shape_data": [  ],
+"format": 2194711,
+"index_count": 6,
+"material": ExtResource( 1 ),
+"primitive": 4,
+"skeleton_aabb": [  ],
+"vertex_count": 4
+}
+
+[node name="Cobwebs_8" type="MeshInstance"]
+mesh = SubResource( 124 )

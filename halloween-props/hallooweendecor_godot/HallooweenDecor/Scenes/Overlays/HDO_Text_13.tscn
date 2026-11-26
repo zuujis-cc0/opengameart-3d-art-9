@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://assets/HallooweenDecor/GLTF/Text.material" type="Material" id=1]
+
+[sub_resource type="ArrayMesh" id=76]
+resource_name = "HallooweenDecor_EMIT_HDO_2k006"
+surfaces/0 = {
+"aabb": AABB( -0.85104, -0.348337, -5.27926e-09, 1.70208, 0.696684, 1.00106e-05 ),
+"array_data": PoolByteArray( 196, 221, 89, 191, 61, 89, 178, 62, 224, 100, 181, 49, 0, 0, 127, 63, 190, 57, 215, 56, 196, 221, 89, 63, 61, 89, 178, 190, 224, 100, 181, 177, 0, 0, 127, 63, 88, 59, 39, 58, 196, 221, 89, 63, 61, 89, 178, 62, 224, 100, 181, 49, 0, 0, 127, 63, 88, 59, 215, 56, 196, 221, 89, 191, 61, 89, 178, 190, 224, 100, 181, 177, 0, 0, 127, 63, 190, 57, 39, 58 ),
+"array_index_data": PoolByteArray( 3, 0, 2, 0, 1, 0, 3, 0, 0, 0, 2, 0 ),
+"blend_shape_data": [  ],
+"format": 2194711,
+"index_count": 6,
+"material": ExtResource( 1 ),
+"primitive": 4,
+"skeleton_aabb": [  ],
+"vertex_count": 4
+}
+
+[node name="HDO_Text_13" type="MeshInstance"]
+mesh = SubResource( 76 )
